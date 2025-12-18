@@ -90,6 +90,25 @@ See `print_bot.py` for configuration.
 
 ---
 
+## Xprinter Driver Installation (XP-D10, XP-D36x, etc.)
+
+For Xprinter label printers (XP-D10, XP-D19, XP-D362B, etc.), we provide a set of PPD files that enable these printers to work on Linux using standard Zebra drivers (ZPL/TSPL emulation).
+
+### How to Install
+
+1.  Navigate to the `xpd10_linux_driver` directory:
+    ```bash
+    cd xpd10_linux_driver
+    ```
+2.  Run the installation script:
+    ```bash
+    sudo bash install.sh
+    ```
+3.  Add your printer via CUPS (http://localhost:631):
+    -   Select your printer from the list.
+    -   When asked for a PPD file, upload the appropriate `.ppd` file from the `xpd10_linux_driver` directory matching your printer model.
+    -   Alternatively, select "Zebra" -> "Zebra ZPL Label Printer" if you don't want to use the specific PPD.
+
 ## Development
 
 Repository: [github.com/remello/draiveri-na-govno](https://github.com/remello/draiveri-na-govno)
